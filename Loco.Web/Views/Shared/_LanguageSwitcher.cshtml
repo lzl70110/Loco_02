@@ -1,0 +1,7 @@
+@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer L
+SetLanguage
+    <input type="hidden" name="returnUrl" value="@(Context.Request.Path)" />
+    <button name="culture" value="bg-BG">@L["Lang_bg"]</button>
+    <button name="culture" value="en-US">@L["Lang_en"]</button>
+</form>

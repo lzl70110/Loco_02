@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Локо_02</title>
+<link rel="stylesheet" href="/css/site.css" />
+</head>
+<body>
+<header>
+<form asp-controller="Culture" asp-action="SetLanguage" method="post">@await Html.PartialAsync("_LanguageSwitcher")</form>
+<partial name="_LoginPartial" />
+</header>
+<div class="container">@RenderBody()</div>
+</body>
+</html>

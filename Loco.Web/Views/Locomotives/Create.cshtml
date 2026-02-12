@@ -1,0 +1,10 @@
+@model Loco.Data.Models.Locomotives.Locomotive
+<h2>Create</h2>
+<form method="post">
+<label>Number</label><input asp-for="Number" />
+<label>Type</label><select asp-for="LocomotiveType" asp-items="Html.GetEnumSelectList<Loco.GCommon.Enums.LocomotiveType>()"></select>
+<label>Unit</label><select asp-for="MeasuringUnit" asp-items="Html.GetEnumSelectList<Loco.GCommon.Enums.MeasuringUnits>()"></select>
+<label>Note</label><textarea asp-for="Note"></textarea>
+<label>Edit note</label><textarea name="editNote"></textarea>
+<button type="submit">Save</button>
+</form>

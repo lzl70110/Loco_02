@@ -1,0 +1,6 @@
+@model IEnumerable<Loco.Data.Models.Locomotives.Locomotive>
+<h1>Locomotives</h1>
+<p><a asp-action="Create">Create</a></p>
+<table><thead><tr><th>Number</th><th>Type</th><th>Unit</th><th></th></tr></thead><tbody>
+@foreach(var x in Model){<tr><td>@x.Number</td><td>@x.LocomotiveType</td><td>@x.MeasuringUnit</td><td><a asp-action="Details" asp-route-id="@x.Id">Details</a> | <a asp-action="Edit" asp-route-id="@x.Id">Edit</a> | <a asp-action="Delete" asp-route-id="@x.Id">Delete</a></td></tr>}
+</tbody></table>

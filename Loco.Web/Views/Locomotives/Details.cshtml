@@ -1,0 +1,15 @@
+@model Loco.Data.Models.Locomotives.Locomotive
+<h2>Details</h2>
+<div>
+<p>@Model.Number</p>
+<p>@Model.LocomotiveType</p>
+<p>@Model.MeasuringUnit</p>
+</div>
+<h3>History</h3>
+@if(Model.History!=null && Model.History.Any()){
+<table><thead><tr><th>When</th><th>Action</th><th>By</th><th>Note</th></tr></thead><tbody>
+@foreach(var h in Model.History.OrderByDescending(x=>x.ActionAtUtc)){
+<tr><td>@h.ActionAtUtc</td><td>@h.Action</td><td>@h.ActorEmail</td><td>@h.EditNote</td></tr>
+}
+</tbody></table>
+}
